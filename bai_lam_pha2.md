@@ -4,7 +4,7 @@
 - **Họ tên:** Nguyễn Đức Toàn
 - **Lớp:** HN-K25-CNTT2
 - **Link repository:** https://github.com/toanhoinon207/HN_K25_CNTT2_CTDL-GT_H01
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** ChatGPT
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** Gemini
 - **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://share.gemini.google/C9zE1oW1TNYN
 
 ## 4.6. Máy rời hàng chờ
